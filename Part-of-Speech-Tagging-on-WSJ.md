@@ -1,5 +1,12 @@
 > label_coutooff = 4, feature_cutoff = 3, reset_weights = false, bias = 0.0:
 
+|Algorithm|Best Score|
+|:--------|---------:|
+|AdaDelta-mini-batch||
+|AdaGrad-mini-batch ||
+|AdaGrad            |97.12|
+|Perceptron         |96.96|
+
 |Algorithm|average|batch_ratio|learning_rate|decaying_rate|Score|
 |:--------|:------|----------:|------------:|------------:|----:|
 |AdaDelta-mini-batch|false|0.1|0.01|0.4|97.19|
@@ -11,9 +18,10 @@
 |AdaGrad-mini-batch |false|0.4|0.01|-  |97.24|
 |AdaGrad            |false|-  |0.01|-  |97.10|
 |AdaGrad            |false|-  |0.02|-  |97.12|
-|AdaGrad            |false|-  |0.03|-  ||
+|AdaGrad            |false|-  |0.03|-  |97.10|
 |Perceptron         |true |-  |0.01|-  |96.96|
-|Perceptron         |true |-  |0.02|-  ||
+|Perceptron         |true |-  |0.02|-  |96.39|
+|Perceptron         |true |-  |0.03|-  |96.33|
 
 |Algorithm|LossType|Thread_Size|Cost|Tolerance|Score|
 |:--------|:-------|----------:|---:|--------:|----:|
