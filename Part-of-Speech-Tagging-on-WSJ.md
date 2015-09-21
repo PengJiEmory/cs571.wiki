@@ -3,10 +3,20 @@
 |Algorithm|average|batch_ratio|learning_rate|decaying_rate|Score|
 |:--------|:------|----------:|------------:|------------:|----:|
 |AdaDelta-mini-batch|false|0.1|0.01|0.4|97.19|
+|AdaDelta-mini-batch|false|0.1|0.01|0.5|97.21|
+|AdaDelta-mini-batch|false|0.1|0.01|0.6|97.21|
+|AdaDelta-mini-batch|false|0.3|0.01|0.5|97.23|
 |AdaGrad-mini-batch |false|0.1|0.01|-  |97.22|
+|AdaGrad-mini-batch |false|0.2|0.01|-  |97.23|
+|AdaGrad-mini-batch |false|0.4|0.01|-  |97.24|
 |AdaGrad            |false|-  |0.01|-  |97.10|
+|AdaGrad            |false|-  |0.02|-  |97.12|
+|AdaGrad            |false|-  |0.03|-  ||
 |Perceptron         |true |-  |0.01|-  |96.96|
+|Perceptron         |true |-  |0.02|-  ||
 
 |Algorithm|LossType|Thread_Size|Cost|Tolerance|Score|
 |:--------|:-------|----------:|---:|--------:|----:|
-|LIBLINEAR-L2-SVC|L1|2|1|0.1|96.96|
+|LIBLINEAR-L2-SVC|L1|         2|   1|      0.1|96.62|
+|LIBLINEAR-L2-SVC|L2|         4|   1|      0.1|96.66|
+|LIBLINEAR-L2-SVC|L2|         4|   1|     0.01|96.77?|
