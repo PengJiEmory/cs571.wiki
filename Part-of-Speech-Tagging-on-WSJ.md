@@ -13,15 +13,25 @@
 |AdaDelta-mini-batch|false|0.1|0.01|0.5|97.21|
 |AdaDelta-mini-batch|false|0.1|0.01|0.6|97.21|
 |AdaDelta-mini-batch|false|0.3|0.01|0.5|97.23|
-|AdaGrad-mini-batch |false|0.1|0.01|-  |97.22|
-|AdaGrad-mini-batch |false|0.2|0.01|-  |97.23|
-|AdaGrad-mini-batch |false|0.4|0.01|-  |97.24|
-|AdaGrad            |false|-  |0.01|-  |97.10|
-|AdaGrad            |false|-  |0.02|-  |97.12|
-|AdaGrad            |false|-  |0.03|-  |97.10|
-|Perceptron         |true |-  |0.01|-  |96.96|
-|Perceptron         |true |-  |0.02|-  |96.39|
-|Perceptron         |true |-  |0.03|-  |96.33|
+
+|Algorithm|average|batch_ratio|learning_rate|Score|
+|:--------|:------|----------:|------------:|----:|
+|AdaGrad-mini-batch|false|0.1|0.01|97.22|
+|AdaGrad-mini-batch|false|0.2|0.01|97.23|
+|AdaGrad-mini-batch|false|0.4|0.01|97.24|
+|AdaGrad-mini-batch|false|0.4|0.02||
+
+|Algorithm|average|learning_rate|Score|
+|:--------|:------|------------:|----:|
+|AdaGrad|false|0.01|97.10|
+|AdaGrad|false|0.02|97.12|
+|AdaGrad|false|0.03|97.10|
+
+|Algorithm|average|learning_rate|Score|
+|:--------|:------|------------:|----:|
+|Perceptron|true|0.01|96.96|
+|Perceptron|true|0.02|96.39|
+|Perceptron|true|0.03|96.33|
 
 |Algorithm|LossType|Thread_Size|Cost|Tolerance|Score|
 |:--------|:-------|----------:|---:|--------:|----:|
