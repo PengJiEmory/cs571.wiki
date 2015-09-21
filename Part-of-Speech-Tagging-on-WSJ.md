@@ -20,6 +20,10 @@ The highest score from my experiments is 97.24 from AdaGrad-mini-batch;
 |AdaDelta-mini-batch|false|0.4|0.01|0.5|97.21|
 |AdaDelta-mini-batch|true |0.3|0.01|0.5|97.22|
 
+|Algorithm|average|batch_ratio|learning_rate|decaying_rate|Score|
+|:--------|:------|----------:|------------:|------------:|----:|
+|AdaGrad-mini-batch + 6 extra features|false|0.1|0.01|0.5|97.21|
+
 |Algorithm|average|batch_ratio|learning_rate|Score|
 |:--------|:------|----------:|------------:|----:|
 |AdaGrad-mini-batch|false|0.1|0.01|97.22|
