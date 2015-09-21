@@ -1,3 +1,5 @@
+The highest score from my experiments is 97.24 from AdaGrad-mini-batch;
+
 > label_coutooff = 4, feature_cutoff = 3, reset_weights = false, bias = 0.0:
 
 |Algorithm|Best Score|
@@ -25,6 +27,11 @@
 |AdaGrad-mini-batch|false|0.4|0.01|97.24|
 |AdaGrad-mini-batch|false|0.4|0.02|97.23|
 |AdaGrad-mini-batch|true |0.4|0.01|97.22|
+
+|Algorithm|average|batch_ratio|learning_rate|Score|
+|:--------|:------|----------:|------------:|----:|
+|AdaGrad-mini-batch + 6 extra features|true |0.1|0.01|97.24|
+|AdaGrad-mini-batch + 6 extra features|false|0.1|0.01|97.22|
 
 |Algorithm|average|learning_rate|Score|
 |:--------|:------|------------:|----:|
