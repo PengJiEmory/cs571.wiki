@@ -6,10 +6,10 @@ Explain how the negative sampling works for _bag-of-words_ and _skip-grams_ in t
 
 **In Word2Vec** 
 
-In the method bag-of-words, within the window of current word, we first calculate the sum of the weights for each bit in the vectors of every words except current word. Then the average is taken for each bit, followed by training by the neural network to obtained the weights . At last, the weights after training are updated for each word.
+In the method bag-of-words, within the window of current word, we first calculate the sum of the weights for each bit in the vectors of every words except current word, then the average is taken for each bit,these averaged weight is stored in "neul". During the training with the neural network, optimized weights are stored in "neule" which is used to update the weights after the training for each word.
 
 As to the method skip-grams, although we don't compute the average of weights (W), we still train the model based on the similarity between current word and all its surrounding words. Weight vectors are learned based on both W(input<->hidden) and V(hidden<->output). 
 
 **In NegativeSampling**
 
-For both bag-of-words and skip-grams, a method called getNegtiveSamples is employed to provide number of sample_size random samples to compute the similarity for training. Thus the computation is much less than the algorithm in Word2Vac which compare all surrounding words within the window.
+For both bag-of-words and skip-grams, a method called getNegtiveSamples is employed to provide sample_size number of random samples from a distribute table (words with higher frequency possessed more entris) to compute the similarity for training. During the training with the neural network, the target word has a label 1 while all its surrounding words have the label 0. Thus the computation is much simpler and less than the algorithm in Word2Vac which compare all surrounding words within the window.
