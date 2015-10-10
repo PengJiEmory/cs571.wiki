@@ -1,3 +1,4 @@
+```
 package edu.emory.mathcs.nlp.component.ner;
 
 /**
@@ -30,3 +31,4 @@ public class getF1Score {
         f1score = 2 * precision * recall / (precision + recall);
     }
 }
+```
