@@ -12,9 +12,9 @@ package edu.emory.mathcs.nlp.component.ner;
  */
 public class getF1Score {
     public void getF1(NERNode[] gold, NERNode[] sys) {
-        int f1score;
-        int precision;
-        int recall;
+        double f1score;
+        double precision;
+        double recall;
         int truePositive = 0;
         int last_match = -1;
         for (int i = 0; gold.length > i; i++) {
@@ -26,9 +26,10 @@ public class getF1Score {
                 }
             }
         }
-        precision = truePositive / sys.length;
-        recall = truePositive / gold.length;
+        precision = (double)truePositive / sys.length;
+        recall = (double)truePositive / gold.length;
         f1score = 2 * precision * recall / (precision + recall);
+        System.out.printf("F1 score is %8.3f\n", f1score);
     }
 }
 ```
