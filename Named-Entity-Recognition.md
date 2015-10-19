@@ -11,7 +11,7 @@ package edu.emory.mathcs.nlp.component.ner;
  * recal = TruePositive / (TruePositive + FalseNegative)
  */
 public class getF1Score {
-    public void getF1(NERNode[] gold, NERNode[] sys) {
+    public double getF1(NERNode[] gold, NERNode[] sys) {
         double f1score;
         double precision;
         double recall;
@@ -29,7 +29,8 @@ public class getF1Score {
         precision = (double)truePositive / sys.length;
         recall = (double)truePositive / gold.length;
         f1score = 2 * precision * recall / (precision + recall);
-        System.out.printf("F1 score is %8.3f\n", f1score);
+        //System.out.printf("F1 score is %8.3f\n", f1score);
+        return f1score;
     }
 }
 ```
