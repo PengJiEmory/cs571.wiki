@@ -22,7 +22,5 @@ This is a graduate course in computer science, studying topics in natural Langua
 * [Homework 3]()
 
 ## Project
-
-### Proposal
-
-### Final Results
+* [Proposal]()
+* [Final Results]()
