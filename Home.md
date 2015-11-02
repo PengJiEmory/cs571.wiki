@@ -13,6 +13,8 @@ This is a graduate course in computer science, studying topics in natural Langua
 * [Quiz 4](https://github.com/PengJiEmory/cs571/wiki/Word2Vec-Explained)
 * [Quiz 5](https://github.com/PengJiEmory/cs571/wiki/Named-Entity-Recognition)
 * [Quiz 6](https://github.com/PengJiEmory/cs571/wiki/Semantic-Role-Labeling)
+* [Quiz 7]()
+* [Quiz 8]()
 
 ## Homeworks
 * [Homework 1]()
