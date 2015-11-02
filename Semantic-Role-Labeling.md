@@ -28,7 +28,7 @@ public class SemanticRoleLabeling {
 
         // add all descendants
         List<NLPNode> children = predicate.getDependentList();
-        while (children != null) {
+        while (children.size() > 0) {
             candidates.addAll(children);
             List<NLPNode> grandchildren = new ArrayList<>();
             for (NLPNode dep : children) {
