@@ -18,7 +18,7 @@ This is a graduate course in computer science, studying topics in natural Langua
 
 ## Homeworks
 * [Homework 1]()
-* [Homework 2]()
+* [Homework 2](https://github.com/PengJiEmory/cs571/wiki/Homework-2-NER)
 * [Homework 3]()
 
 ## Project
