@@ -1,7 +1,13 @@
-Ambiguity Class
+### Hyperparameter optimization<br>
+L1-regulation improve the accuracy about 2% without ambiguity introduced
 
-Chunk Validation
-```
+### Ambiguity Class<br>
+The ambiguity class improved the accuracy by about 5%.
+
+### Chunk Validation<br>
+Chunk Validation didn't help, instead it decrease the accuracy.<br>
+**Code**
+```java
 		N lastNode = null;
 		for (N node : nodes) {
 			String tag = node.getNamedEntityTag();
