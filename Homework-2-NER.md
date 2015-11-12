@@ -1,3 +1,6 @@
+### Result<br>
+Accuracy on test data: 89.77%<br>
+
 ### Hyperparameter optimization<br>
 L1-regulation improve the accuracy about 2% without ambiguity introduced
 
