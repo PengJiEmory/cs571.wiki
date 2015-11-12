@@ -1,11 +1,36 @@
 ### Result<br>
 Accuracy on test data: 89.77%<br>
+learning rate: 0.02, l1: 1.0E-6, bias: 0<br>
 
 ### Hyperparameter optimization<br>
-L1-regulation improve the accuracy about 2% without ambiguity introduced
+**L1-regulation** improve the accuracy about 2% without ambiguity introduced (adagrad)
+
+|L1 |1.0E-6    |2.5E-7|0     |2.0E-6
+|---|---------:|-----:|-----:|-----:|
+|F1 |92.61%    |92.78%|92.44%|92.49%|
+|P  |93.59%    |93.53%|93.18%|
+|R  |91.65%    |91.89%|91.72%|
+
+**roll_in** has an optimized value 0.95
+
+|roll_in|1    |0.98 | 0.95|0.9  |
+|-------|----:|----:|----:|----:|
+|F1     |92.58|92.56|92.61|92.54|
+
+**feature_size** 
+
+|Feature_size| 1,000,000| 1,500,000| Feature_hash=False|
+|------------|---------:|---------:|------------------:|
+|F1          |92.61     |92.64     |92.65              |
+
+**bias** didn't show any luck, modified when max_epochs=100
+
+|bias|0     |0.1   |0.01  |0.001 |
+|----|-----:|-----:|-----:|-----:|
+|F1  |92.57%|92.52%|92.55%|92.53%|
 
 ### Ambiguity Class<br>
-The ambiguity class improved the accuracy by about 5%.
+Employing the dictionary from Jinho derived from DBPedia, ambiguity class was assigned to each token, leading to an improvement of the accuracy by about 0.5%.<br>
 
 ### Chunk Validation<br>
 Chunk Validation didn't help, instead it decrease the accuracy.<br>
