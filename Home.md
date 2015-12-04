@@ -14,12 +14,11 @@ This is a graduate course in computer science, studying topics in natural Langua
 * [Quiz 5](https://github.com/PengJiEmory/cs571/wiki/Named-Entity-Recognition)
 * [Quiz 6](https://github.com/PengJiEmory/cs571/wiki/Semantic-Role-Labeling)
 * [Quiz 7](https://github.com/PengJiEmory/cs571/wiki/Gazetteers)
-* [Quiz 8](https://github.com/PengJiEmory/cs571/wiki/Homework3-Sentiment-Analysis)
 
 ## Homeworks
 * [Homework 1]()
 * [Homework 2](https://github.com/PengJiEmory/cs571/wiki/Homework-2-NER)
-* [Homework 3]()
+* [Homework 3](https://github.com/PengJiEmory/cs571/wiki/Homework3-Sentiment-Analysis)
 
 ## Project
 * [Proposal]()
