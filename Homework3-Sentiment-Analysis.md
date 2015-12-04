@@ -1,4 +1,4 @@
-We employed [StanfordNLP](http://nlp.stanford.edu/sentiment/) to predict the sentiment label for both the training data and testing data. Furthermore, we also employed [nltk trainer](https://github.com/japerk/nltk-trainer) to train 5 scikit-learn machine learning models to predict the sentiment label for both the training data and testing data.
+We employed [StanfordNLP](http://nlp.stanford.edu/software/corenlp.shtml) to predict the sentiment label for both the training data and testing data. Furthermore, we also employed [nltk trainer](https://github.com/japerk/nltk-trainer) to train 5 scikit-learn machine learning models to predict the sentiment label for both the training data and testing data.
 
 Thus, for each phrase in both training data and testing data we obtained 6 sentiment labels. We treat these 6 sentiment labels as features to do another round of classification and prediction with 3 other scikit-learn machine models
 
