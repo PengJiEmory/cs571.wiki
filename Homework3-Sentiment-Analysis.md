@@ -20,10 +20,10 @@ example<br>
 
 ### Results:<br>
 
-Accuracy for training data and testing data
+_Accuracy for training data and testing data_
 
-| |StanfordNLP|Lin.Dis.Ana|Log.Reg.|KNN|
-|-|-----------|-----------|--------|---|
+|   |StanfordNLP|Lin. Dis. Ana|Log. Reg.|KNN|
+|---|----------:|------------:|--------:|--:|
 |training|72.376%|71.762%|60.550%|49.171%|
 |testing |64.513%|64.195%|58.227%|45.814%|
 
